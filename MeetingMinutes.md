@@ -10,7 +10,9 @@
 > * Enter User Stories into Github project and assign teamates
 > * Create storyboards (Bella has an ipad)
 > * Write wiki description
-(Where are you Riggen)
+> * Bella is meeting with the TA to go over our User Stories on Thursday
+
+
 
 # November-3-2025 In Person Meeting
 ## Attended by Adrian, Riggen, Seth, Bella, Nick
