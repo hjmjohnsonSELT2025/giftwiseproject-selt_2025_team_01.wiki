@@ -1,3 +1,16 @@
+# November-5-2025 In Person Meeting
+## Attended by Adrian, Seth, Bella, Nick
+* Generated User stories
+* Assigned Values to User Stories
+* Chose which stories to implement for sprint 1
+### Action Items
+* Before Friday 
+> * Figure out how to enter User Stories into Github Projects
+* Next Meeting
+> * Create storyboards (Bella has an ipad)
+> * Write wiki description
+(Where are you Riggen)
+
 # November-3-2025 In Person Meeting
 ## Attended by Adrian, Riggen, Seth, Bella, Nick
 * Discussed planning for next and future meeting
