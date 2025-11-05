@@ -7,6 +7,7 @@
 * Before Friday 
 > * Figure out how to enter User Stories into Github Projects
 * Next Meeting
+> * Enter User Stories into Github project and assign teamates
 > * Create storyboards (Bella has an ipad)
 > * Write wiki description
 (Where are you Riggen)
