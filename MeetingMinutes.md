@@ -3,6 +3,7 @@
 * Generated User stories
 * Assigned Values to User Stories
 * Chose which stories to implement for sprint 1
+[User Stories Doc](https://docs.google.com/document/d/1mhziFIXuvQn-PWJ41tkr5x5NOAO0nCa0PRUbFPg8Vnw/edit?tab=t.0)
 ### Action Items
 * Before Friday 
 > * Figure out how to enter User Stories into Github Projects
