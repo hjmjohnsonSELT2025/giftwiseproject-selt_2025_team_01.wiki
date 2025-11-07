@@ -1,3 +1,11 @@
+# November-7-2025 In Person Meeting
+## Attended by Adrian, Riggen, Seth, Bella, Nick
+
+### Questions for TA
+> * Do we need html views to pass the user stories for the iteration? 
+
+
+
 # November-5-2025 In Person Meeting
 ## Attended by Adrian, Seth, Bella, Nick
 * Generated User stories
