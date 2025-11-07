@@ -3,8 +3,8 @@
 * Bella created Low-Fi drawings and added them to ProjectSummary
 * Created GitHub project with iterative development template
 * Figured out how to add User Stories as issues into the project
-### Action Items
-* Finish entering User Stories with difficulty levels into GitHub project and start writing code
+### Action Items 
+* Finish entering User Stories with difficulty levels into GitHub project and start writing code by Sunday night 11/09
 * Question for TA: Do we need html views to pass the user stories for the iteration? 
 
 
