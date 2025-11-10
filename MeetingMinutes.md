@@ -1,3 +1,13 @@
+# November-10-2025 In Person Meeting
+## Attended by Adrian, Riggen, Seth, Bella, Nick
+* Assigned Points to User Stories
+### Action Items
+* Start Coding by generating project file structure (Adrian and Seth pair programming)
+* Need to assign current user stories to everyone
+
+
+
+
 # November-7-2025 In Person Meeting
 ## Attended by Adrian, Riggen, Seth, Bella, Nick
 * Bella created Low-Fi drawings and added them to ProjectSummary
