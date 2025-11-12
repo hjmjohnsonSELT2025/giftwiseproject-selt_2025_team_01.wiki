@@ -1,3 +1,11 @@
+# November-12-2025 In Person Meeting
+## Attended by Adrian, Riggen, Seth, Bella, Nick
+* Adrian and Seth push template of project to github
+* Assigned everyone user stories
+### Action Items
+* Finish assigned user stories by EOD Friday
+
+
 # November-10-2025 In Person Meeting
 ## Attended by Adrian, Riggen, Seth, Bella, Nick
 * Assigned Points to User Stories
