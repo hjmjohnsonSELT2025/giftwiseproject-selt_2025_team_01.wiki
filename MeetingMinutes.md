@@ -1,16 +1,24 @@
-# November-12-2025 In Person Meeting
+# November-14-2025 In-Person Meeting
 ## Attended by Adrian, Riggen, Seth, Bella, Nick
-* Adrian and Seth push template of project to github
+* Covered updates for the end of the first iteration
+* Assigned next scrum master (Adrian)
+### Action Items
+* Discuss what User Stories to be completed for the second iteration
+
+
+# November-12-2025 In-Person Meeting
+## Attended by Adrian, Riggen, Seth, Bella, Nick
+* Adrian and Seth push the template of project to GitHub
 * Assigned everyone user stories
 ### Action Items
 * Finish assigned user stories by EOD Friday
 
 
-# November-10-2025 In Person Meeting
+# November-10-2025 In-Person Meeting
 ## Attended by Adrian, Riggen, Seth, Bella, Nick
 * Assigned Points to User Stories
 ### Action Items
-* Start Coding by generating project file structure (Adrian and Seth pair programming)
+* Start coding by generating project file structure (Adrian and Seth pair programming)
 * Need to assign current user stories to everyone
 
 
