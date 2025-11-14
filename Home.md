@@ -1,1 +1,44 @@
-Welcome to the giftwiseproject-selt_2025_team_01 wiki!
+# Welcome to the Project Wiki
+
+This wiki provides an overview of our project, documentation of our progress, and key resources for understanding our work. Use the links below to navigate to the main sections of the wiki.
+
+---
+
+## Wiki Navigation
+
+- **[Project Summary](https://github.com/hjmjohnsonSELT2025/giftwiseproject-selt_2025_team_01/wiki/ProjectSummary)**  
+  Overview of the project, purpose, goals, intended users, and key features.
+
+- **[Meeting Minutes](https://github.com/hjmjohnsonSELT2025/giftwiseproject-selt_2025_team_01/wiki/MeetingMinutes)**  
+  Weekly meeting notes, decisions made, action items, and progress updates.
+
+---
+
+## About Our Group
+
+Our team consists of **5 students** working on this project for **Software Engineering Language and Tools**. Each member contributes to different parts of the design and development process, including:
+
+- **Seth Bolen**
+- **Riggen Snyder** — current Scrum Master  
+- **Bella Conrad**
+- **Nick Matthews** 
+- **Adrian Alvarez**
+
+Our goal is to collaborate effectively, apply principles learned in class, and deliver a polished, functional project by the end of the term.
+
+---
+
+## Project Goals
+
+- Build a functional prototype  
+- Demonstrate key technical concepts  
+- Document progress clearly  
+- Work collaboratively using GitHub
+
+---
+
+## Quick Links
+
+- **[Main Repository](https://github.com/hjmjohnsonSELT2025/giftwiseproject-selt_2025_team_01)**  
+- Link to **Heroku App**  
+- Link to any **API documentation**
