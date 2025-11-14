@@ -19,10 +19,10 @@ This wiki provides an overview of our project, documentation of our progress, an
 Our team consists of **5 students** working on this project for **Software Engineering Language and Tools**. Each member contributes to different parts of the design and development process, including:
 
 - **Seth Bolen**
-- **Riggen Snyder** — current Scrum Master  
+- **Riggen Snyder**  
 - **Bella Conrad**
 - **Nick Matthews** 
-- **Adrian Alvarez**
+- **Adrian Alvarez** — current Scrum Master
 
 Our goal is to collaborate effectively, apply principles learned in class, and deliver a polished, functional project by the end of the term.
 
