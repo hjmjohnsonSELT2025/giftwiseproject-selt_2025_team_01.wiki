@@ -61,7 +61,3 @@
 ### Action items
 * Bring ideas for User Stories and story boarding on Wednesday
 * Research how to plan projects inside Github (We are confirmed to use github) (Probably github Issues or Projects)
-
-
-# month-day-year In Person Meeting
-## Attended by Adrian, Riggen, Seth, Bella, Nick
