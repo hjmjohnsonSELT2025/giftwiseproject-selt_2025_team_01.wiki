@@ -12,6 +12,11 @@ This wiki provides an overview of our project, documentation of our progress, an
 - **[Meeting Minutes](https://github.com/hjmjohnsonSELT2025/giftwiseproject-selt_2025_team_01/wiki/MeetingMinutes)**  
   Weekly meeting notes, decisions made, action items, and progress updates.
 
+- **Iteration Summaries**
+  - **[Iteration Summary 1]()**
+  - **[Iteration Summary 2](Iteration Summary 2)**
+  - **[Iteration Summary 3](Iteration Summary 3)**
+
 ---
 
 ## About Our Group
