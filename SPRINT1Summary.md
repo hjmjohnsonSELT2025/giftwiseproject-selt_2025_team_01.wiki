@@ -2,7 +2,7 @@
 
 ## UI / Storyboard Sketches
 - Pictured are our sketches for the login page, the signup page, the main page, and the new recipient page:  
-  ![IMG_0367](https://github.com/user-attachments/assets/acaabd61-e42a-4096-a177-d0e0d046f5f5)
+  ![sprint1LoFi](https://github.com/user-attachments/assets/6845ac57-af79-4fc4-9a96-7da069e9e0d9)
 
 ---
 
