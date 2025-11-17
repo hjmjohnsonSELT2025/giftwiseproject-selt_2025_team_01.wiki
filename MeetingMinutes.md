@@ -1,3 +1,19 @@
+# November-17-2025 In-Person Meeting
+## Attended by Adrian, Riggen, Seth, Bella, Nick
+* Assigned user stories for sprint 2
+* Reorganized how the team communicates
+  * Use the Teams channel more
+  * update team on PR and starting user stories
+  * Added a general chat subject in the channel
+* Emphasized adding lo-fi drawings to each user story when needed
+* Emphasized doing TDD
+### Action Items
+* Adrian meets with Cavan
+* Assign and start user stories
+  * Make new branches, delete old ones
+* Check in on teams development
+
+
 # November-14-2025 In-Person Meeting
 ## Attended by Adrian, Riggen, Seth, Bella, Nick
 * Covered updates for the end of the first iteration
