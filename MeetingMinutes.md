@@ -1,3 +1,14 @@
+# November-21-2025 In-Person Meeting
+## Attended by Adrian, Riggen, Seth, Bella
+* Stories need to be finished by Friday during Thanksgiving break
+* Bella will be adding a workflow to run the spec and BDD tests when code is pushed
+* Only have 6 stories left for this sprint
+  * If time allows, start working on the backlog
+### Action Items
+* Push finished sprint 2 to Heroku
+* Check in on teams development over break
+
+
 # November-17-2025 In-Person Meeting
 ## Attended by Adrian, Riggen, Seth, Bella, Nick
 * Assigned user stories for sprint 2
