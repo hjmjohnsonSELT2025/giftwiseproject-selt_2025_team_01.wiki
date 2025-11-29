@@ -14,7 +14,7 @@ This wiki provides an overview of our project, documentation of our progress, an
 
 - **Sprint Summaries**
   - **[Sprint 1 Summary](https://github.com/hjmjohnsonSELT2025/giftwiseproject-selt_2025_team_01/wiki/SPRINT1Summary)**
-  - **[Sprint 2 Summary](Sprint 2 Summary)**
+  - **[Sprint 2 Summary](https://github.com/hjmjohnsonSELT2025/giftwiseproject-selt_2025_team_01/wiki/SPRINT2Summary)**
   - **[Sprint 3 Summary](Sprint 3 Summary)**
 
 ---
