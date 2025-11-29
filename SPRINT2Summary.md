@@ -4,17 +4,17 @@
 Below are the storyboards and UI sketches for the features implemented in Sprint 2. Placeholders are included for images that can be uploaded later.
 
 - **Recipient Profile View**
-   ![RecipientProfileStoryboard](<img width="1037" height="757" alt="image" src="https://github.com/user-attachments/assets/975c11fe-8cf9-4226-80bb-00f1aa831769" />)
+   ![Recipient Profile View](https://github.com/user-attachments/assets/ccaf6477-e050-4ec9-ac50-513ffe355c7b)
   
 - **Persistent Login / Home Page Routing**
 
 - **Account Profile with Preferences (Name, Age, Occupation, Hobbies, Likes/Dislikes)**
-  ![AccountProfileStoryboard](<img width="1016" height="1204" alt="image" src="https://github.com/user-attachments/assets/573e0943-5135-4af9-83bd-66fe09b2953e" />)
+  ![Account Profile Info](https://github.com/user-attachments/assets/385515dc-3c7d-473f-86b3-092dcc711e8c)
 
 - **Update Account Profile**
 
 - **Event Management (Create, Edit/Delete, List Events)**
-  ![EventManagementStoryboard](<img width="1210" height="902" alt="image" src="https://github.com/user-attachments/assets/1d6a1a9c-4179-4fb3-a532-d98bfc7f861b" />)
+  ![Event Management](https://github.com/user-attachments/assets/4753a272-da9d-4aaf-97f9-587db297a39a)
 
 ---
 
