@@ -1,3 +1,17 @@
+# December-1-2025 In-Person Meeting
+## Attended by Adrian, Riggen, Seth, Bella, Nick
+* Began our final sprint for the project
+* Team members will choose their own user stories to work on, with loose coordination to avoid overlap.
+* Bella will focus on refining and improving the website’s views.
+* Adrian will work on learning and integrating language-model functionality.
+* Riggen will work on implementing the gift-ideas feature.
+* Nick will continue and finish the user-assignment-to-events functionality.
+
+### Action Items
+* Check in on development progress throughout the week.
+* Plan out the week’s tasks and ensure everyone is aligned.
+* Push any completed sprint work to Heroku as it becomes ready.
+
 # November-21-2025 In-Person Meeting
 ## Attended by Adrian, Riggen, Seth, Bella
 * Stories need to be finished by Friday during Thanksgiving break
