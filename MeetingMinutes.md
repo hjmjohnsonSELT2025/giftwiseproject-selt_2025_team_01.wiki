@@ -1,3 +1,14 @@
+# December-3-2025 In-Person Meeting
+## Attended by Adrian, Riggen, Seth, Bella, Nick
+* Rediscussed user stories we plan on doing.
+* Discussed new potential user stories like 2FA
+* Refined our week schedule
+
+### Action Items
+* Continue to check in on development progress throughout the week.
+* Plan out the week’s tasks and ensure everyone is aligned.
+* Push any completed sprint work to Heroku as it becomes ready.
+
 # December-1-2025 In-Person Meeting
 ## Attended by Adrian, Riggen, Seth, Bella, Nick
 * Began our final sprint for the project
