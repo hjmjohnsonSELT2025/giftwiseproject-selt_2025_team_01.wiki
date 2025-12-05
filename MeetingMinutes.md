@@ -1,3 +1,11 @@
+# December-5-2025 In-Person Meeting
+## Attended by Adrian, Riggen, Seth, Bella, Nick
+* Discussed the user stories we have worked on.
+* Discussed what needs to be prioritized next week (Primarily overhauling the views)
+
+### Action Items
+* Push any completed sprint work to Heroku as it becomes ready.
+
 # December-3-2025 In-Person Meeting
 ## Attended by Adrian, Riggen, Seth, Bella, Nick
 * Rediscussed user stories we plan on doing.
