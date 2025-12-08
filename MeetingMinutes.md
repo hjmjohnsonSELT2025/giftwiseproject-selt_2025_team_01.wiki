@@ -1,3 +1,20 @@
+# December-8-2025 In-Person Meeting
+## Attended by Adrian, Riggen, Seth, Bella, Nick
+* Riggen is almost done implementing basic gift-related functionality, expecting to open PR for this later today
+* Decided to prioritize the following stories/features:
+  * authentication for login/session management
+  * LLM integration
+  * Caching of LLM usage
+  * Front-end styling
+
+### Action Items:
+* Start working on authentication feature
+* Complete basic gift-related functionality
+* Once basic gift-related functionality working, start LLM integration
+
+### Action Items
+* Push any completed sprint work to Heroku as it becomes ready.
+
 # December-5-2025 In-Person Meeting
 ## Attended by Adrian, Riggen, Seth, Bella, Nick
 * Discussed the user stories we have worked on.
