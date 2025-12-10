@@ -12,9 +12,6 @@
 * Complete basic gift-related functionality
 * Once basic gift-related functionality working, start LLM integration
 
-### Action Items
-* Push any completed sprint work to Heroku as it becomes ready.
-
 # December-5-2025 In-Person Meeting
 ## Attended by Adrian, Riggen, Seth, Bella, Nick
 * Discussed the user stories we have worked on.
