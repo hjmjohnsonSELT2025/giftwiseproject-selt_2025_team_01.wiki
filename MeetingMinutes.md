@@ -1,3 +1,17 @@
+# December-10-2025 In-Person Meeting
+## Attended by Adrian, Riggen, Seth, Bella, Nick
+* I (Nick) am almost done with adding event-specific gift functionality. Just a few bugs remaining, expecting to finish this within a few hours
+* Seth is working on 2-factor authentication. Encountering a few bugs, but making good progress.
+* Adrian is working on LLM-integration for gift suggestions. Encountering a few bugs, but making good progress.
+* Bella made a fantastic Figma front-end storyboard. We'll fine-tune this a bit, then use this as a guide when implementing our actual front-end.
+
+### Action Items:
+* Bella will continue fine-tuning Figma front-end design.
+* I will finish the event-specific gift functionality, then start working on translating Bella's Figma front-end design into our actual code.
+* Seth will continue working on 2-factor authentication.
+* Adrian will continue working on LLM-integration.
+* Riggen will help Adrian with LLM-integration.
+
 # December-8-2025 In-Person Meeting
 ## Attended by Adrian, Riggen, Seth, Bella, Nick
 * Riggen is almost done implementing basic gift-related functionality, expecting to open PR for this later today
