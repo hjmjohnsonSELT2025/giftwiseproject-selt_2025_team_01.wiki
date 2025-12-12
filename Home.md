@@ -26,8 +26,8 @@ Our team consists of **5 students** working on this project for **Software Engin
 - **Seth Bolen**
 - **Riggen Snyder**  
 - **Bella Conrad**
-- **Nick Matthews** 
-- **Adrian Alvarez** — current Scrum Master
+- **Nick Matthews** — current Scrum Master
+- **Adrian Alvarez**
 
 Our goal is to collaborate effectively, apply principles learned in class, and deliver a polished, functional project by the end of the term.
 
