@@ -1,3 +1,15 @@
+# December-12-2025 In-Person Meeting
+## Attended by Adrian, Riggen, Seth, Bella, Nick
+* Nick completed adding event-specific functionality.
+* Seth completed password-reset functionality.
+* Adrian and Riggen completed LLM-integration for gift ideas, both for event-dependent AND event-independent gifts.
+* Nick and Bella started a branch for front-end changes, got Tailwind set up, and are ready to transform the front-end.
+
+### Action Items:
+* Nick and Bella will continue working on front-end design.
+* Seth and Adrian will continue working on 2-factor authentication.
+* Riggen will work on adding additional functionality such as adding budgets to recipients in events, implementing gift purchase status feature, etc.
+
 # December-10-2025 In-Person Meeting
 ## Attended by Adrian, Riggen, Seth, Bella, Nick
 * Nick is almost done with adding event-specific gift functionality. Just a few bugs remaining, expecting to finish this within a few hours
