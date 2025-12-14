@@ -10,7 +10,7 @@ Below are the storyboards and UI sketches for the features implemented in Sprint
   ![EventGiftLofi](https://github.com/user-attachments/assets/9cfddf63-f053-4b85-9393-a69dceaf1cce)
 
 - **Application Flow Diagram**
-  <img width="2916" height="3767" alt="Giftwise Flow Diagram" src="https://github.com/user-attachments/assets/a2bc8d3b-6f12-4bbd-af54-58bda6ad3558" />
+  <img src="https://github.com/user-attachments/assets/a2bc8d3b-6f12-4bbd-af54-58bda6ad3558" width="600" />
 
 - **Figma UI Inspirations**
   <img width="880" height="691" alt="UI_Inspo1" src="https://github.com/user-attachments/assets/22c771a7-31ba-4d28-9a92-efca2f070303" />
