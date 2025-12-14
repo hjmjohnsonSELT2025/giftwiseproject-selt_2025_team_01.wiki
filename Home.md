@@ -46,4 +46,4 @@ Our goal is to collaborate effectively, apply principles learned in class, and d
 
 - **[Main Repository](https://github.com/hjmjohnsonSELT2025/giftwiseproject-selt_2025_team_01)**  
 - **[Heroku App](https://giftwise-10b0e357cd5b.herokuapp.com/)** 
-- Link to any **API documentation**
+- **[OpenAI API Documentation](https://platform.openai.com/docs/api-reference/introduction)**
